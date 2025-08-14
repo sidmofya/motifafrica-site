@@ -1,0 +1,166 @@
+[build]
+  # Build settings
+  publish = "."
+  command = "echo 'Static site - no build required'"
+
+[build.environment]
+  NODE_VERSION = "18"
+
+# Security headers
+[[headers]]
+  for = "/*"
+  [headers.values]
+    # Security headers
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    
+    # HTTPS enforcement
+    Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    
+    # Content Security Policy
+    Content-Security-Policy = "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; img-src 'self' data: https:; connect-src 'self'; frame-ancestors 'none';"
+
+# Cache optimization for static assets
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/favicon.ico"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+# HTML caching (shorter for content updates)
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+
+# Compression
+[[headers]]
+  for = "*"
+  [headers.values]
+    # Enable compression
+    Vary = "Accept-Encoding"
+
+# Custom 404 page
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# Redirect common paths to clean URLs
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/home"
+  to = "/"
+  status = 301
+
+# Future page redirects (update these when you create the actual pages)
+[[redirects]]
+  from = "/sovereignty-counsel"
+  to = "/#leadership-counsel"
+  status = 302
+
+[[redirects]]
+  from = "/partnership-analysis"
+  to = "/#partnership-analysis"
+  status = 302
+
+[[redirects]]
+  from = "/sovereignty-index"
+  to = "/#initiatives"
+  status = 302
+
+[[redirects]]
+  from = "/continental-intelligence"
+  to = "/#initiatives"
+  status = 302
+
+[[redirects]]
+  from = "/consultation"
+  to = "/#contact"
+  status = 302
+
+[[redirects]]
+  from = "/contact"
+  to = "/#contact"
+  status = 302
+
+[[redirects]]
+  from = "/jacobean-compromise"
+  to = "/#digital-independence"
+  status = 302
+
+[[redirects]]
+  from = "/sovereignty-briefings"
+  to = "/#resources"
+  status = 302
+
+[[redirects]]
+  from = "/dependency-analysis"
+  to = "/#resources"
+  status = 302
+
+[[redirects]]
+  from = "/research-archive"
+  to = "/#resources"
+  status = 302
+
+[[redirects]]
+  from = "/newsletter"
+  to = "/#contact"
+  status = 302
+
+[[redirects]]
+  from = "/speaking"
+  to = "/#contact"
+  status = 302
+
+# Domain redirects (when you set up motifafrica.com)
+# [[redirects]]
+#   from = "https://your-netlify-subdomain.netlify.app/*"
+#   to = "https://motifafrica.com/:splat"
+#   status = 301
+#   force = true
+
+# Asset optimization
+[build.processing]
+  skip_processing = false
+
+[build.processing.css]
+  bundle = true
+  minify = true
+
+[build.processing.js]
+  bundle = true
+  minify = true
+
+[build.processing.html]
+  pretty_urls = true
+
+[build.processing.images]
+  compress = true

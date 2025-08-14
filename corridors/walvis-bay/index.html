@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Walvis Bay Corridor Intelligence - MOTIF Africa</title>
+    <meta name="description" content="Strategic intelligence on the Trans-Kalahari and Walvis Bay corridors. Join the waitlist for sovereignty-first analysis of Namibian gateway strategy.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: #ffffff;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: #ffffff;
+            padding: 2rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #000000;
+            text-decoration: none;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 3rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #718096;
+            font-weight: 400;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+
+        .nav-menu a:hover {
+            color: #2d3748;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: #f8fafc;
+            padding: 1rem 2rem;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb a {
+            color: #718096;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a:hover {
+            color: #2d3748;
+        }
+
+        .breadcrumb span {
+            color: #a0aec0;
+            margin: 0 0.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 8rem 2rem 6rem;
+            background: #ffffff;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .coming-soon-badge {
+            display: inline-block;
+            background: #d97706;
+            color: white;
+            padding: 0.5rem 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            color: #2d3748;
+            line-height: 1.1;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: #718096;
+            margin-bottom: 2rem;
+            font-weight: 300;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #4a5568;
+            max-width: 800px;
+            margin: 0 auto 3rem;
+            line-height: 1.7;
+        }
+
+        .corridor-stats {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 600;
+            color: #d97706;
+            margin-bottom: 0.5rem;
+        }
+
+        .stat-label {
+            font-size: 0.9rem;
+            color: #718096;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Strategic Importance */
+        .importance-section {
+            padding: 6rem 2rem;
+            background: #f8fafc;
+        }
+
+        .importance-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .importance-section h2 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #2d3748;
+        }
+
+        .importance-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .importance-item {
+            background: #ffffff;
+            padding: 2.5rem 2rem;
+        }
+
+        .importance-item h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #2d3748;
+        }
+
+        .importance-item p {
+            color: #718096;
+            line-height: 1.7;
+        }
+
+        /* Waitlist Section */
+        .waitlist-section {
+            padding: 6rem 2rem;
+            background: #ffffff;
+        }
+
+        .waitlist-container {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .waitlist-section h2 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            color: #2d3748;
+        }
+
+        .waitlist-section p {
+            font-size: 1.1rem;
+            color: #718096;
+            margin-bottom: 3rem;
+            line-height: 1.7;
+        }
+
+        .waitlist-form {
+            background: #f8fafc;
+            padding: 3rem 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: #2d3748;
+        }
+
+        .form-group input,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            background: #ffffff;
+            color: #2d3748;
+            font-size: 1rem;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: #dc2626;
+        }
+
+        .submit-button {
+            background: #2d3748;
+            color: white;
+            padding: 1rem 3rem;
+            border: none;
+            font-weight: 400;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.2s;
+            width: 100%;
+        }
+
+        .submit-button:hover {
+            background: #1a202c;
+        }
+
+        .benefits-list {
+            text-align: left;
+            list-style: none;
+            margin-top: 2rem;
+        }
+
+        .benefits-list li {
+            margin-bottom: 0.8rem;
+            padding-left: 1.5rem;
+            position: relative;
+            color: #4a5568;
+        }
+
+        .benefits-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #38a169;
+            font-weight: 600;
+        }
+
+        /* Timeline Section */
+        .timeline-section {
+            padding: 6rem 2rem;
+            background: #f8fafc;
+        }
+
+        .timeline-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .timeline-section h2 {
+            font-size: 2.5rem;
+            font-weight: 300;
+            margin-bottom: 3rem;
+            color: #2d3748;
+        }
+
+        .timeline-item {
+            background: #ffffff;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            text-align: left;
+            display: flex;
+            align-items: center;
+            gap: 2rem;
+        }
+
+        .timeline-date {
+            background: #dc2626;
+            color: white;
+            padding: 1rem 1.5rem;
+            font-weight: 600;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .timeline-content h3 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #2d3748;
+        }
+
+        .timeline-content p {
+            color: #718096;
+        }
+
+        /* Footer */
+        .footer {
+            background: #f8fafc;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid #e2e8f0;
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 3rem;
+        }
+
+        .footer h3 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #2d3748;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer ul li {
+            margin-bottom: 0.8rem;
+        }
+
+        .footer ul li a {
+            color: #718096;
+            text-decoration: none;
+            transition: color 0.2s;
+            font-weight: 300;
+        }
+
+        .footer ul li a:hover {
+            color: #2d3748;
+        }
+
+        .footer-bottom {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #e2e8f0;
+            color: #a0aec0;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .corridor-stats,
+            .importance-grid,
+            .footer-container {
+                grid-template-columns: 1fr;
+            }
+
+            .timeline-item {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/services">Services</a></li>
+                <li><a href="/insights">Insights</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="/">Home</a>
+            <span>/</span>
+            <a href="/corridors">Corridors</a>
+            <span>/</span>
+            <span>Walvis Bay Corridor</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="coming-soon-badge">COMING SOON</div>
+            <h1>Walvis Bay Corridor Intelligence</h1>
+            <p class="subtitle">
+                Strategic intelligence on Namibia's Trans-Kalahari gateway to Southern Africa
+            </p>
+            <p class="description">
+                The Walvis Bay Corridor connects Botswana and inland South Africa to the Atlantic through 
+                Namibia's premier port. Our sovereignty-first analysis examines how this corridor challenges 
+                traditional trade routes and creates new strategic dependencies.
+            </p>
+
+            <div class="corridor-stats">
+                <div class="stat-item">
+                    <div class="stat-number">1,500</div>
+                    <div class="stat-label">Kilometers</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">Major</div>
+                    <div class="stat-label">Regional Trade Value</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">3</div>
+                    <div class="stat-label">Countries Connected</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Importance -->
+    <section class="importance-section">
+        <div class="importance-container">
+            <h2>Strategic Value</h2>
+            
+            <div class="importance-grid">
+                <div class="importance-item">
+                    <h3>Alternative Gateway</h3>
+                    <p>
+                        Provides Botswana and northern South Africa with Atlantic access, 
+                        reducing dependency on South African ports and creating leverage.
+                    </p>
+                </div>
+                
+                <div class="importance-item">
+                    <h3>Namibian Positioning</h3>
+                    <p>
+                        Walvis Bay positions Namibia as a regional transit hub and creates 
+                        new revenue streams from neighboring countries' trade.
+                    </p>
+                </div>
+                
+                <div class="importance-item">
+                    <h3>Resource Export Route</h3>
+                    <p>
+                        Critical for Botswana's diamond exports and emerging copper mining, 
+                        with sovereignty implications for resource revenue flows.
+                    </p>
+                </div>
+                
+                <div class="importance-item">
+                    <h3>Regional Competition</h3>
+                    <p>
+                        Competes with traditional routes through Durban and Cape Town, 
+                        reshaping Southern Africa's logistics landscape.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section class="waitlist-section">
+        <div class="waitlist-container">
+            <h2>Join the Waitlist</h2>
+            <p>
+                Be first to access Walvis Bay Corridor Intelligence. Our sovereignty-first 
+                analysis will reveal strategic implications of Namibia's gateway positioning 
+                and regional trade route competition.
+            </p>
+            
+            <form class="waitlist-form">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="organization">Organization</label>
+                    <input type="text" id="organization" name="organization">
+                </div>
+                
+                <div class="form-group">
+                    <label for="role">Primary Interest</label>
+                    <select id="role" name="role">
+                        <option value="">Select your focus area</option>
+                        <option value="government">Government/Policy</option>
+                        <option value="mining">Mining/Resources</option>
+                        <option value="logistics">Logistics/Transport</option>
+                        <option value="investment">Investment/Finance</option>
+                        <option value="research">Research/Analysis</option>
+                    </select>
+                </div>
+                
+                <button type="submit" class="submit-button">Notify Me When Available</button>
+                
+                <ul class="benefits-list">
+                    <li>Founding member pricing (25% discount)</li>
+                    <li>Trans-Kalahari analysis framework</li>
+                    <li>Port competition intelligence</li>
+                    <li>Strategic consultation access</li>
+                </ul>
+            </form>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="timeline-section">
+        <div class="timeline-container">
+            <h2>Development Schedule</h2>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Q4 2025</div>
+                <div class="timeline-content">
+                    <h3>Regional Assessment</h3>
+                    <p>Comprehensive analysis across Namibia, Botswana, and South Africa</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Q1 2026</div>
+                <div class="timeline-content">
+                    <h3>Competitive Framework</h3>
+                    <p>Port competition analysis and trade route sovereignty mapping</p>
+                </div>
+            </div>
+            
+            <div class="timeline-item">
+                <div class="timeline-date">Q2 2026</div>
+                <div class="timeline-content">
+                    <h3>Intelligence Service</h3>
+                    <p>Monthly Walvis Bay Corridor Intelligence launches</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div>
+                <h3>Intelligence</h3>
+                <ul>
+                    <li><a href="/corridors/lobito">Lobito Corridor</a></li>
+                    <li><a href="/corridors/lapsset">LAPSSET (Coming Soon)</a></li>
+                    <li><a href="/corridors/maputo">Maputo Corridor (Coming Soon)</a></li>
+                    <li><a href="/corridors/northern">Northern Corridor (Coming Soon)</a></li>
+                    <li><a href="/corridors/walvis-bay">Walvis Bay (Coming Soon)</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="/custom-research">Custom Research</a></li>
+                    <li><a href="/systems-integration">Systems Integration</a></li>
+                    <li><a href="/continental-briefings">Continental Briefings</a></li>
+                </ul>
+            </div>
+            
+            <div>
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="/contact">Contact Us</a></li>
+                    <li><a href="/sample-intelligence">Sample Intelligence</a></li>
+                    <li><a href="/about">About MOTIF</a></li>
+                    <li><a href="/privacy">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handling
+        document.querySelector('.waitlist-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            console.log('Walvis Bay waitlist signup:', data);
+            
+            alert('Thank you! You\'ve been added to the Walvis Bay Corridor waitlist.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

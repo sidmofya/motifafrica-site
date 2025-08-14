@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kafwego Mining Collective - Project Showcase | MOTIF Africa</title>
+    <meta name="description" content="Community-based large scale mine ownership model for iron ore, copper, and gold. Strategic intelligence on how collective ownership can build mineral sovereignty from the ground up.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background: #1d1d1d;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(29, 29, 29, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #d1a347;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #d1a347;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1rem 2rem;
+            margin-top: 80px;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb a {
+            color: #c7c7c7;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a:hover {
+            color: #d1a347;
+        }
+
+        .breadcrumb span {
+            color: #8a8a8a;
+            margin: 0 0.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 8rem 2rem 6rem;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23d1a347" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 2;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: rgba(209, 163, 71, 0.2);
+            color: #d1a347;
+            padding: 0.5rem 1.5rem;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-bottom: 2rem;
+            letter-spacing: 0.5px;
+            border: 1px solid rgba(209, 163, 71, 0.3);
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            line-height: 1.1;
+            letter-spacing: 1px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.4rem;
+            color: #d1a347;
+            margin-bottom: 3rem;
+            font-weight: 400;
+            line-height: 1.3;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            max-width: 800px;
+            line-height: 1.7;
+        }
+
+        /* Vision Section */
+        .vision-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .vision-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .vision-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .vision-content {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .vision-content p {
+            margin-bottom: 2rem;
+        }
+
+        .vision-content .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .vision-content .statement {
+            font-size: 1.3rem;
+            margin: 3rem 0;
+            font-style: italic;
+            border-left: 4px solid #d1a347;
+            padding-left: 2rem;
+            text-align: left;
+        }
+
+        /* Challenge Section */
+        .challenge-section {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .challenge-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .challenge-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .challenge-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .challenge-item {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .challenge-item::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .challenge-item:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .challenge-item h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #d1a347;
+        }
+
+        .challenge-item p {
+            color: #e5e5e5;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .challenge-item .stat {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 1rem;
+            border-radius: 4px;
+            text-align: center;
+            border-left: 3px solid #c7512a;
+        }
+
+        .challenge-item .stat-number {
+            font-size: 2rem;
+            font-weight: 600;
+            color: #d1a347;
+            display: block;
+        }
+
+        .challenge-item .stat-label {
+            font-size: 0.9rem;
+            color: #c7c7c7;
+        }
+
+        /* Model Section */
+        .model-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .model-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .model-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .model-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 4rem;
+            align-items: start;
+        }
+
+        .model-content {
+            font-size: 1.1rem;
+            color: #e5e5e5;
+            line-height: 1.8;
+        }
+
+        .model-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .model-content .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .model-visual {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .model-visual::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .model-visual h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: #d1a347;
+        }
+
+        .ownership-structure {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .ownership-structure li {
+            margin-bottom: 1rem;
+            padding: 1rem 1.5rem;
+            background: rgba(43, 43, 43, 0.5);
+            border-left: 3px solid #c7512a;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .ownership-name {
+            font-weight: 500;
+            color: #f0f0f0;
+        }
+
+        .ownership-share {
+            color: #d1a347;
+            font-weight: 600;
+        }
+
+        /* Framework Section */
+        .framework-section {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .framework-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .framework-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .framework-steps {
+            display: grid;
+            gap: 3rem;
+        }
+
+        .framework-step {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2.5rem;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 2rem;
+            align-items: start;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .framework-step:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+        }
+
+        .step-number {
+            background: #d1a347;
+            color: #1d1d1d;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .step-content p {
+            color: #e5e5e5;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-insight {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #c7512a;
+        }
+
+        .step-insight h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #d1a347;
+        }
+
+        .step-insight p {
+            color: #c7c7c7;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Impact Section */
+        .impact-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .impact-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .impact-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .impact-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .impact-card {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .impact-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .impact-card:hover {
+            background: rgba(29, 29, 29, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .impact-card h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #d1a347;
+        }
+
+        .impact-card p {
+            color: #e5e5e5;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        .impact-metrics {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #c7512a;
+        }
+
+        .impact-metrics h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #f0f0f0;
+        }
+
+        .impact-metrics ul {
+            list-style: none;
+        }
+
+        .impact-metrics li {
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+            color: #c7c7c7;
+            font-size: 0.9rem;
+        }
+
+        .impact-metrics li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #d1a347;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 8rem 2rem;
+            background: #d1a347;
+            color: #1d1d1d;
+            text-align: center;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #1d1d1d;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: rgba(29, 29, 29, 0.8);
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: #1d1d1d;
+            color: #d1a347;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #1d1d1d;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: #1d1d1d;
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 1px solid rgba(29, 29, 29, 0.3);
+            color: rgba(29, 29, 29, 0.8);
+        }
+
+        .cta-button.secondary:hover {
+            background: #1d1d1d;
+            color: #d1a347;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1d1d1d;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-intro {
+            margin-bottom: 3rem;
+        }
+
+        .footer-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d1a347;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(229, 229, 229, 0.1);
+            color: #8a8a8a;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .challenge-grid,
+            .impact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .model-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .framework-step {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/sovereignty-lens">Framework</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="/">Home</a>
+            <span>/</span>
+            <a href="/projects">Projects</a>
+            <span>/</span>
+            <span>Kafwego Mining Collective</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="project-tag">STRATEGIC INTELLIGENCE PROJECT</div>
+            <h1>Kafwego Mining Collective</h1>
+            <p class="subtitle">Community-Based Large Scale Mine Ownership Model for Iron Ore, Copper, and Gold</p>
+            <p class="description">
+                What if communities owned the mines instead of just providing labor? The Kafwego project designs 
+                a community-based ownership model for large-scale mining operations—iron ore, copper, and gold—that 
+                builds wealth from the ground up while preserving sovereignty over natural resources.
+            </p>
+        </div>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision-section">
+        <div class="vision-container">
+            <h2>Reimagining Mine Ownership</h2>
+            
+            <div class="vision-content">
+                <p>
+                    <span class="emphasis">Africa's minerals should build Africa's wealth.</span> 
+                    But most mining operations extract value twice—first from the earth, then from the communities. 
+                    International mining companies own the resources, employ the locals, and export the profits.
+                </p>
+                
+                <div class="statement">
+                    "What if the community was the mining company?"
+                </div>
+                
+                <p>
+                    The Kafwego model reverses this relationship. Instead of communities providing labor to foreign 
+                    mining companies, <span class="emphasis">communities become the mining companies</span>—owning 
+                    the operations, capturing the value, and controlling their mineral destiny.
+                </p>
+                
+                <p>
+                    This isn't small-scale artisanal mining. This is <span class="emphasis">large-scale, 
+                    professional mining operations owned and operated by African communities</span> with 
+                    sovereignty frameworks built into every contract.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Challenge Section -->
+    <section class="challenge-section">
+        <div class="challenge-container">
+            <h2>The Extraction Problem</h2>
+            
+            <div class="challenge-grid">
+                <div class="challenge-item">
+                    <h3>Value Extraction</h3>
+                    <p>
+                        Mining communities see little benefit from resource extraction. 
+                        They provide labor but don't own equity or capture long-term value.
+                    </p>
+                    <div class="stat">
+                        <span class="stat-number">5%</span>
+                        <span class="stat-label">typical community revenue share</span>
+                    </div>
+                </div>
+
+                <div class="challenge-item">
+                    <h3>Foreign Ownership</h3>
+                    <p>
+                        Most large-scale mining operations are owned by foreign companies, 
+                        with profits flowing out of Africa rather than building local wealth.
+                    </p>
+                    <div class="stat">
+                        <span class="stat-number">85%</span>
+                        <span class="stat-label">of major mines foreign-owned</span>
+                    </div>
+                </div>
+
+                <div class="challenge-item">
+                    <h3>Limited Local Capacity</h3>
+                    <p>
+                        Communities often lack the technical capacity, financing, and 
+                        operational expertise to develop large-scale mining operations independently.
+                    </p>
+                    <div class="stat">
+                        <span class="stat-number">2%</span>
+                        <span class="stat-label">of mining revenues to skills development</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Section -->
+    <section class="model-section">
+        <div class="model-container">
+            <h2>Community Ownership Model</h2>
+            
+            <div class="model-grid">
+                <div class="model-content">
+                    <p>
+                        <span class="emphasis">The Kafwego model creates community mining corporations</span> 
+                        that own and operate large-scale iron ore, copper, and gold mining operations. 
+                        Communities don't just supply labor—they own the company.
+                    </p>
+                    <p>
+                        Through blended financing, technical partnerships, and sovereignty frameworks, 
+                        communities can access the capital and expertise needed for large-scale operations 
+                        while maintaining majority ownership and operational control.
+                    </p>
+                    <p>
+                        <span class="emphasis">This isn't charity. This is capitalism with sovereignty.</span> 
+                        Communities become mining entrepreneurs, building generational wealth while 
+                        controlling their natural resources.
+                    </p>
+                </div>
+                
+                <div class="model-visual">
+                    <h3>Ownership Structure</h3>
+                    <ul class="ownership-structure">
+                        <li>
+                            <span class="ownership-name">Community Collective</span>
+                            <span class="ownership-share">51%</span>
+                        </li>
+                        <li>
+                            <span class="ownership-name">Technical Partner</span>
+                            <span class="ownership-share">25%</span>
+                        </li>
+                        <li>
+                            <span class="ownership-name">Development Finance</span>
+                            <span class="ownership-share">15%</span>
+                        </li>
+                        <li>
+                            <span class="ownership-name">Government Stake</span>
+                            <span class="ownership-share">9%</span>
+                        </li>
+                    </ul>
+                    <p style="color: #c7c7c7; font-size: 0.9rem; margin-top: 1rem;">
+                        Community maintains majority control with professional partnerships
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Framework Section -->
+    <section class="framework-section">
+        <div class="framework-container">
+            <h2>Implementation Framework</h2>
+            
+            <div class="framework-steps">
+                <div class="framework-step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>Community Organization</h3>
+                        <p>
+                            Establish formal community mining corporations with clear governance structures, 
+                            ownership frameworks, and decision-making processes that preserve democratic control.
+                        </p>
+                        <div class="step-insight">
+                            <h4>Key Element:</h4>
+                            <p>
+                                Legal structures that ensure community ownership can't be diluted through 
+                                future financing rounds or partnership agreements.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="framework-step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Technical Partnerships</h3>
+                        <p>
+                            Partner with mining companies that provide technical expertise and operational 
+                            knowledge in exchange for minority equity, not majority control.
+                        </p>
+                        <div class="step-insight">
+                            <h4>Key Element:</h4>
+                            <p>
+                                Technology transfer requirements ensure communities build internal capacity 
+                                while accessing world-class mining expertise.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="framework-step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Sovereignty-First Financing</h3>
+                        <p>
+                            Blended financing from development banks, impact investors, and mineral buyers 
+                            that preserves community control while providing necessary capital.
+                        </p>
+                        <div class="step-insight">
+                            <h4>Key Element:</h4>
+                            <p>
+                                Resource-backed financing that doesn't use mineral reserves as collateral, 
+                                preserving community ownership over their natural wealth.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="framework-step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Value Chain Integration</h3>
+                        <p>
+                            Move beyond raw ore extraction to processing, refining, and value addition 
+                            within Africa, capturing more value at each stage of the mining value chain.
+                        </p>
+                        <div class="step-insight">
+                            <h4>Key Element:</h4>
+                            <p>
+                                Local processing facilities owned by the community collective, turning 
+                                iron ore into steel, copper into wire, gold into finished products.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="framework-step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Generational Wealth Building</h3>
+                        <p>
+                            Structure operations to build long-term community wealth through reinvestment, 
+                            education, infrastructure development, and diversified economic activities.
+                        </p>
+                        <div class="step-insight">
+                            <h4>Key Element:</h4>
+                            <p>
+                                Community development funds that invest mining profits in education, 
+                                infrastructure, and economic diversification for post-mining sustainability.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Section -->
+    <section class="impact-section">
+        <div class="impact-container">
+            <h2>Transformational Impact</h2>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <h3>For Mining Communities</h3>
+                    <p>
+                        Transform from labor providers to owners, building generational wealth while 
+                        maintaining control over their natural resources and economic destiny.
+                    </p>
+                    <div class="impact-metrics">
+                        <h4>Community Benefits:</h4>
+                        <ul>
+                            <li>Majority ownership of mining operations</li>
+                            <li>Direct profit participation</li>
+                            <li>Skills development and capacity building</li>
+                            <li>Infrastructure investment from mining revenues</li>
+                            <li>Economic diversification opportunities</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <h3>For African Governments</h3>
+                    <p>
+                        Increase domestic ownership of mining sector while building local capacity 
+                        for large-scale operations and value chain development.
+                    </p>
+                    <div class="impact-metrics">
+                        <h4>Government Benefits:</h4>
+                        <ul>
+                            <li>Higher tax revenues from local ownership</li>
+                            <li>Reduced dependency on foreign mining companies</li>
+                            <li>Local value chain development</li>
+                            <li>Technology transfer and skills building</li>
+                            <li>Community stability and development</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <h3>For Technical Partners</h3>
+                    <p>
+                        Access African mineral resources through partnership rather than ownership, 
+                        building long-term relationships with community-owned operations.
+                    </p>
+                    <div class="impact-metrics">
+                        <h4>Partner Benefits:</h4>
+                        <ul>
+                            <li>Stable, long-term mineral supply agreements</li>
+                            <li>Reduced political and social risks</li>
+                            <li>Technology transfer partnerships</li>
+                            <li>Sustainable mining operation models</li>
+                            <li>Community goodwill and social license</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="impact-card">
+                    <h3>For Development Partners</h3>
+                    <p>
+                        Support innovative models that build African wealth and capacity while 
+                        achieving development objectives through market-based approaches.
+                    </p>
+                    <div class="impact-metrics">
+                        <h4>Development Impact:</h4>
+                        <ul>
+                            <li>Community-led economic development</li>
+                            <li>Sustainable financing models</li>
+                            <li>Local capacity building outcomes</li>
+                            <li>Wealth redistribution through ownership</li>
+                            <li>Sovereignty-preserving development</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Build Community Mining Sovereignty</h2>
+            <p>
+                Partner with intelligence that serves community ownership and mineral sovereignty. 
+                Join the architects of a new model where communities control their mining destiny.
+            </p>
+            
+            <div class="cta-buttons">
+                <a href="/contact" class="cta-button">→ Explore Community Mining Models</a>
+                <a href="/projects" class="cta-button secondary">→ View Other Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-intro">
+                <p>MOTIF Africa is not a media brand.<br>It is an intelligence partner for Africa's long future.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="/">Manifesto</a>
+                <a href="/about">The Architects</a>
+                <a href="/sovereignty-lens">Framework</a>
+                <a href="/contact">Contact</a>
+                <a href="/linkedin">LinkedIn</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+            </div>
+        </footer>
+    </body>
+    </html>

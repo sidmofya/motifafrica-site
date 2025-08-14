@@ -1,0 +1,36 @@
+# Netlify _redirects file
+# https://docs.netlify.com/routing/redirects/
+
+# Remove trailing slashes
+/*/ /:splat 301!
+
+# Clean URLs - remove .html extension
+/index.html / 301!
+/home / 301!
+
+# Corridor redirects (until individual pages are built)
+/corridors/lobito /#intelligence 302
+/corridors/lapsset /#intelligence 302  
+/corridors/maputo /#intelligence 302
+/corridors/northern /#intelligence 302
+/corridors/walvis-bay /#intelligence 302
+
+# System analysis redirects
+/clusters /#framework 302
+/energy-systems /#framework 302
+
+# Service redirects
+/strategic-positioning /#african-leaders 302
+/market-intelligence /#global-investors 302
+/systems-integration /#intelligence 302
+/continental-intelligence /#intelligence 302
+
+# Resource redirects
+/sovereignty-lens /#framework 302
+/contact /#contact 302
+/newsletter /#contact 302
+/speaking /#media 302
+/about /#network 302
+
+# Social media and external links
+/linkedin https://linkedin.com/company/motif-africa 302

@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - The Architects Behind the Intelligence | MOTIF Africa</title>
+    <meta name="description" content="We are not distant analysts. We are architects, builders, and sovereigns who understand Africa from the inside. Meet the team behind MOTIF Africa's intelligence.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background: #1d1d1d;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(29, 29, 29, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #d1a347;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #d1a347;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1rem 2rem;
+            margin-top: 80px;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb a {
+            color: #c7c7c7;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a:hover {
+            color: #d1a347;
+        }
+
+        .breadcrumb span {
+            color: #8a8a8a;
+            margin: 0 0.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 8rem 2rem 6rem;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23d1a347" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            line-height: 1.1;
+            letter-spacing: 1px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: #d1a347;
+            margin-bottom: 3rem;
+            font-weight: 400;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Philosophy Section */
+        .philosophy {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .philosophy-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .philosophy h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #d1a347;
+            letter-spacing: 1px;
+        }
+
+        .philosophy-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            font-weight: 300;
+        }
+
+        .philosophy-text p {
+            margin-bottom: 2rem;
+        }
+
+        .philosophy-text .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .philosophy-text .statement {
+            font-size: 1.3rem;
+            margin: 3rem 0;
+            font-style: italic;
+            border-left: 4px solid #d1a347;
+            padding-left: 2rem;
+            text-align: left;
+        }
+
+        /* Team Section */
+        .team {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .team-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .team h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 3rem;
+        }
+
+        .team-member {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .team-member::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .team-member:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .member-header {
+            margin-bottom: 1.5rem;
+        }
+
+        .member-name {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            color: #d1a347;
+            margin-bottom: 0.5rem;
+        }
+
+        .member-title {
+            font-size: 1rem;
+            color: #c7c7c7;
+            font-weight: 400;
+            margin-bottom: 0.5rem;
+        }
+
+        .member-location {
+            font-size: 0.9rem;
+            color: #8a8a8a;
+            font-style: italic;
+        }
+
+        .member-expertise {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #d1a347;
+            margin-bottom: 1.5rem;
+        }
+
+        .member-expertise h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: #e5e5e5;
+        }
+
+        .member-expertise p {
+            color: #c7c7c7;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .member-insight {
+            font-style: italic;
+            color: #d1a347;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            position: relative;
+            padding-left: 1rem;
+        }
+
+        .member-insight::before {
+            content: '"';
+            font-size: 2rem;
+            color: rgba(209, 163, 71, 0.3);
+            position: absolute;
+            left: -0.5rem;
+            top: -0.3rem;
+            font-family: Georgia, serif;
+        }
+
+        /* Principles Section */
+        .principles {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .principles-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .principles h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .principles-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+        }
+
+        .principle {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border-left: 4px solid #d1a347;
+        }
+
+        .principle h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .principle p {
+            color: #e5e5e5;
+            line-height: 1.7;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 8rem 2rem;
+            background: #d1a347;
+            color: #1d1d1d;
+            text-align: center;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #1d1d1d;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: rgba(29, 29, 29, 0.8);
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: #1d1d1d;
+            color: #d1a347;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #1d1d1d;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: #1d1d1d;
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 1px solid rgba(29, 29, 29, 0.3);
+            color: rgba(29, 29, 29, 0.8);
+        }
+
+        .cta-button.secondary:hover {
+            background: #1d1d1d;
+            color: #d1a347;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1d1d1d;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-intro {
+            margin-bottom: 3rem;
+        }
+
+        .footer-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d1a347;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(229, 229, 229, 0.1);
+            color: #8a8a8a;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .team-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .principles-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/sovereignty-lens">Framework</a></li>
+                <li><a href="/corridors/lobito">Intelligence</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="/">Home</a>
+            <span>/</span>
+            <span>About</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>The Architects Behind the Intelligence</h1>
+            <p class="subtitle">We are not distant analysts. We are builders.</p>
+            <p class="description">
+                We understand Africa from the inside—its corridors, clusters, and energy systems—because 
+                we have spent our lives building within them. We are the sovereigns, the diaspora, the 
+                architects of Africa's long future.
+            </p>
+        </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section class="philosophy">
+        <div class="philosophy-container">
+            <h2>Our Conviction</h2>
+            
+            <div class="philosophy-text">
+                <p>We believe that <span class="emphasis">intelligence without conviction is just data</span>. 
+                Analysis without stake is just observation.</p>
+                
+                <p>We are not neutral. We are not extractive. We are not distant.</p>
+                
+                <div class="statement">
+                    We are Africans, by birth and by choice, building intelligence 
+                    for those who share our conviction in Africa's sovereign future.
+                </div>
+                
+                <p>Our team spans the continent and its diaspora—from Lusaka to London, 
+                from Lagos to Perth. We bring <span class="emphasis">ground truth from the inside</span>, 
+                not projections from the outside.</p>
+                
+                <p>This is how we deliver intelligence that bends time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team">
+        <div class="team-container">
+            <h2>The Architects</h2>
+            
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Sid Mofya</div>
+                        <div class="member-title">Chief Architect</div>
+                        <div class="member-location">Zambia • Global</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Strategic Intelligence Architecture</h4>
+                        <p>Builds sovereignty-first analytical frameworks for continental economic systems. Architect of MOTIF's three-systems approach to African strategic intelligence.</p>
+                    </div>
+                    <div class="member-insight">
+                        We design intelligence for those who plant seeds they may never see grow.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Joy Simwaba</div>
+                        <div class="member-title">Southern Africa, Energy</div>
+                        <div class="member-location">Southern Africa</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Energy Systems & Sovereign Power</h4>
+                        <p>Maps energy independence pathways across Southern Africa's corridors. Analyzes grid integration, renewable transitions, and resource sovereignty strategies.</p>
+                    </div>
+                    <div class="member-insight">
+                        Energy is sovereignty. Who controls the electrons controls the future.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Victor Mwenda</div>
+                        <div class="member-title">East Africa, Agriculture</div>
+                        <div class="member-location">East Africa</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Agricultural Corridors & Food Sovereignty</h4>
+                        <p>Intelligence on East Africa's agricultural value chains, corridor development, and food system sovereignty. Tracks trade flows from farm to port.</p>
+                    </div>
+                    <div class="member-insight">
+                        Food sovereignty is the foundation of all other sovereignties.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Eric Osiakwan</div>
+                        <div class="member-title">West Africa, Venture Capital</div>
+                        <div class="member-location">West Africa</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Capital Flows & Innovation Clusters</h4>
+                        <p>Maps venture capital flows and innovation cluster development across West Africa. Analyzes how capital shapes technological sovereignty.</p>
+                    </div>
+                    <div class="member-insight">
+                        Capital without sovereignty is just extraction with better marketing.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Diane Henry Lepart</div>
+                        <div class="member-title">London & GCC, Capital</div>
+                        <div class="member-location">London • Gulf</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>International Capital & Sovereign Finance</h4>
+                        <p>Intelligence on global capital flows into Africa from London and Gulf markets. Analyzes dependency structures and sovereign financing alternatives.</p>
+                    </div>
+                    <div class="member-insight">
+                        The best capital comes with no strings attached—and that's the hardest capital to find.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Ibrahim Sagna</div>
+                        <div class="member-title">North Africa, Culture</div>
+                        <div class="member-location">North Africa</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Cultural Corridors & Soft Power</h4>
+                        <p>Maps cultural flows and soft power dynamics across North Africa's corridors. Analyzes how culture shapes economic relationships and sovereign positioning.</p>
+                    </div>
+                    <div class="member-insight">
+                        Culture is the first corridor. Everything else follows.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Alick Macha Haangala</div>
+                        <div class="member-title">Australia, Mining</div>
+                        <div class="member-location">Australia</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Mining Intelligence & Resource Sovereignty</h4>
+                        <p>Analyzes global mining value chains from an African sovereignty perspective. Maps how resource extraction shapes corridor development and energy transitions.</p>
+                    </div>
+                    <div class="member-insight">
+                        Africa's minerals should build Africa's future, not someone else's.
+                    </div>
+                </div>
+
+                <div class="team-member">
+                    <div class="member-header">
+                        <div class="member-name">Vine Mwense</div>
+                        <div class="member-title">Europe, Infrastructure</div>
+                        <div class="member-location">Europe</div>
+                    </div>
+                    <div class="member-expertise">
+                        <h4>Infrastructure Diplomacy & Sovereign Development</h4>
+                        <p>Intelligence on European infrastructure investment in Africa. Analyzes sovereignty implications of development finance and infrastructure partnerships.</p>
+                    </div>
+                    <div class="member-insight">
+                        Infrastructure is politics by other means. Every road tells a story of power.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Principles Section -->
+    <section class="principles">
+        <div class="principles-container">
+            <h2>How We Work</h2>
+            
+            <div class="principles-grid">
+                <div class="principle">
+                    <h3>Inside Intelligence</h3>
+                    <p>We don't analyze Africa from conference rooms in London or New York. We work within the systems we analyze—embedded in the corridors, clusters, and energy networks that shape the continent's future.</p>
+                </div>
+                
+                <div class="principle">
+                    <h3>Conviction Over Neutrality</h3>
+                    <p>We believe in Africa's sovereign future. This isn't bias—it's the analytical lens that reveals opportunities and risks that "neutral" analysis systematically misses.</p>
+                </div>
+                
+                <div class="principle">
+                    <h3>Generational Thinking</h3>
+                    <p>We design intelligence for those building Africa's long future. Our timeframes are measured in decades, not quarters. Our clients plant seeds they may never see grow.</p>
+                </div>
+                
+                <div class="principle">
+                    <h3>Ground Truth</h3>
+                    <p>We gather intelligence through direct relationships, not proxy reports. Our analysis comes from stakeholders who shape outcomes, not observers who track them.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>Join the Architects</h2>
+            <p>
+                Work with intelligence built by Africans, for Africans, and for those who share 
+                our conviction in Africa's sovereign future.
+            </p>
+            
+            <div class="cta-buttons">
+                <a href="/contact" class="cta-button">→ Start a Conversation</a>
+                <a href="/corridors/lobito" class="cta-button secondary">→ See Our Intelligence</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-intro">
+                <p>MOTIF Africa is not a media brand.<br>It is an intelligence partner for Africa's long future.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="/">Manifesto</a>
+                <a href="/sovereignty-lens">Strategic Framework</a>
+                <a href="/corridors/lobito">Intelligence</a>
+                <a href="/contact">Contact</a>
+                <a href="/linkedin">LinkedIn</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

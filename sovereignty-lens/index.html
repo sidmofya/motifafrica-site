@@ -1,0 +1,1198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Sovereignty Lens - MOTIF Africa</title>
+    <meta name="description" content="Our analytical framework for strategic intelligence. We don't analyze Africa from the outside—we apply sovereignty-first frameworks that reveal what neutral analysis misses.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background: #1d1d1d;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(29, 29, 29, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #d1a347;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #d1a347;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1rem 2rem;
+            margin-top: 80px;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb a {
+            color: #c7c7c7;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a:hover {
+            color: #d1a347;
+        }
+
+        .breadcrumb span {
+            color: #8a8a8a;
+            margin: 0 0.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 8rem 2rem 6rem;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23d1a347" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            line-height: 1.1;
+            letter-spacing: 1px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: #d1a347;
+            margin-bottom: 3rem;
+            font-weight: 400;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Introduction Section */
+        .intro-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .intro-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .intro-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #f0f0f0;
+            text-align: center;
+            letter-spacing: 1px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            margin-top: 3rem;
+        }
+
+        .intro-text {
+            font-size: 1.1rem;
+            color: #e5e5e5;
+            line-height: 1.8;
+        }
+
+        .intro-text p {
+            margin-bottom: 1.5rem;
+        }
+
+        .intro-text .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .analogy-box {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border-left: 4px solid #d1a347;
+        }
+
+        .analogy-box h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #d1a347;
+        }
+
+        .analogy-box p {
+            color: #c7c7c7;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .analogy-box .highlight {
+            background: rgba(209, 163, 71, 0.1);
+            padding: 1.5rem;
+            border-radius: 4px;
+            font-style: italic;
+            color: #d1a347;
+            border-left: 3px solid #c7512a;
+        }
+
+        /* Three Systems Framework */
+        .systems-section {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .systems-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .systems-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .systems-diagram {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 4rem 3rem;
+            margin-bottom: 4rem;
+            text-align: center;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .systems-diagram::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .systems-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .system-node {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 2.5rem 2rem;
+            border-radius: 8px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .system-node:hover {
+            background: rgba(29, 29, 29, 0.8);
+            transform: translateY(-4px);
+        }
+
+        .system-node.clusters {
+            border-top: 4px solid #3182ce;
+        }
+
+        .system-node.corridors {
+            border-top: 4px solid #d97706;
+        }
+
+        .system-node.energy {
+            border-top: 4px solid #38a169;
+        }
+
+        .system-node h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .system-node p {
+            color: #c7c7c7;
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .connections {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 2rem;
+            font-size: 1.1rem;
+            color: #e5e5e5;
+            font-weight: 500;
+        }
+
+        .connection-arrow {
+            margin: 0 1rem;
+            color: #d1a347;
+            font-size: 1.5rem;
+        }
+
+        .systems-explanation {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .system-detail {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .system-detail:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+        }
+
+        .system-detail.clusters {
+            border-left: 4px solid #3182ce;
+        }
+
+        .system-detail.corridors {
+            border-left: 4px solid #d97706;
+        }
+
+        .system-detail.energy {
+            border-left: 4px solid #38a169;
+        }
+
+        .system-detail h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: #d1a347;
+        }
+
+        .system-detail ul {
+            list-style: none;
+            margin-bottom: 2rem;
+        }
+
+        .system-detail li {
+            margin-bottom: 0.8rem;
+            padding-left: 1rem;
+            position: relative;
+            color: #c7c7c7;
+            font-size: 0.95rem;
+        }
+
+        .system-detail li:before {
+            content: "•";
+            position: absolute;
+            left: 0;
+            color: #d1a347;
+        }
+
+        .sovereignty-questions {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 2rem;
+            border-radius: 4px;
+            margin-top: 1.5rem;
+            border-left: 3px solid #c7512a;
+        }
+
+        .sovereignty-questions h4 {
+            font-size: 1.1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .sovereignty-questions p {
+            color: #c7c7c7;
+            font-size: 0.9rem;
+            font-style: italic;
+            line-height: 1.6;
+        }
+
+        /* Methodology Section */
+        .methodology-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .methodology-container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .methodology-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .methodology-intro {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .methodology-intro p {
+            font-size: 1.2rem;
+            color: #c7c7c7;
+            line-height: 1.7;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .methodology-intro .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .methodology-steps {
+            display: grid;
+            gap: 3rem;
+        }
+
+        .step {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 2rem;
+            align-items: start;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .step:hover {
+            background: rgba(29, 29, 29, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+        }
+
+        .step-number {
+            background: #d1a347;
+            color: #1d1d1d;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+
+        .step-content h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.6rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .step-content p {
+            color: #e5e5e5;
+            line-height: 1.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .step-example {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #c7512a;
+        }
+
+        .step-example h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #d1a347;
+        }
+
+        .step-example p {
+            color: #c7c7c7;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+
+        /* Applications Section */
+        .applications-section {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .applications-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .applications-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .applications-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+
+        .application-card {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .application-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .application-card:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .application-card h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 2rem;
+            color: #d1a347;
+        }
+
+        .use-case {
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .use-case:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .use-case h4 {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 0.8rem;
+            color: #f0f0f0;
+        }
+
+        .use-case p {
+            color: #c7c7c7;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+
+        /* Conviction Section */
+        .conviction-section {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .conviction-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .conviction-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .conviction-text {
+            font-size: 1.2rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            font-weight: 300;
+        }
+
+        .conviction-text p {
+            margin-bottom: 2rem;
+        }
+
+        .conviction-text .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .conviction-text .statement {
+            font-size: 1.3rem;
+            margin: 3rem 0;
+            font-style: italic;
+            border-left: 4px solid #d1a347;
+            padding-left: 2rem;
+            text-align: left;
+        }
+
+        /* CTA Section */
+        .cta-section {
+            padding: 8rem 2rem;
+            background: #d1a347;
+            color: #1d1d1d;
+            text-align: center;
+        }
+
+        .cta-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .cta-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #1d1d1d;
+        }
+
+        .cta-section p {
+            font-size: 1.1rem;
+            margin-bottom: 3rem;
+            color: rgba(29, 29, 29, 0.8);
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: #1d1d1d;
+            color: #d1a347;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border: 2px solid #1d1d1d;
+        }
+
+        .cta-button:hover {
+            background: transparent;
+            color: #1d1d1d;
+        }
+
+        .cta-button.secondary {
+            background: transparent;
+            border: 1px solid rgba(29, 29, 29, 0.3);
+            color: rgba(29, 29, 29, 0.8);
+        }
+
+        .cta-button.secondary:hover {
+            background: #1d1d1d;
+            color: #d1a347;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1d1d1d;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-intro {
+            margin-bottom: 3rem;
+        }
+
+        .footer-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d1a347;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(229, 229, 229, 0.1);
+            color: #8a8a8a;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .intro-grid,
+            .systems-grid,
+            .systems-explanation,
+            .applications-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .step {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/corridors/lobito">Intelligence</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="/">Home</a>
+            <span>/</span>
+            <span>Sovereignty Lens</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>The Sovereignty Lens</h1>
+            <p class="subtitle">Our analytical framework for strategic intelligence</p>
+            <p class="description">
+                We don't analyze Africa from the outside. We apply sovereignty-first frameworks 
+                that reveal opportunities and risks that neutral analysis systematically misses. 
+                This isn't bias—it's conviction that serves those building Africa's long future.
+            </p>
+        </div>
+    </section>
+
+    <!-- Introduction -->
+    <section class="intro-section">
+        <div class="intro-container">
+            <h2>Why Sovereignty-First?</h2>
+            
+            <div class="intro-grid">
+                <div class="intro-text">
+                    <p>
+                        <span class="emphasis">Every analytical framework embeds assumptions about what matters.</span> 
+                        Conventional economic analysis optimizes for efficiency, growth, and market access—often 
+                        treating sovereignty as a constraint to be minimized.
+                    </p>
+                    <p>
+                        We reverse this assumption. Our sovereignty-first lens treats autonomy, 
+                        strategic positioning, and long-term independence as primary objectives, 
+                        with economic efficiency as one tool among many.
+                    </p>
+                    <p>
+                        <span class="emphasis">This perspective reveals strategic opportunities and dependency risks</span> 
+                        that markets-first analysis systematically overlooks. We design intelligence for sovereigns, 
+                        not subjects.
+                    </p>
+                </div>
+                
+                <div class="analogy-box">
+                    <h3>The ESG Analogy</h3>
+                    <p>
+                        Just as ESG analysts apply environmental and social frameworks to financial 
+                        performance, we apply sovereignty frameworks to strategic decisions.
+                    </p>
+                    <p>
+                        ESG analysis doesn't reject financial performance—it asks how environmental 
+                        and social factors affect long-term value creation.
+                    </p>
+                    <div class="highlight">
+                        Similarly, sovereignty-first analysis doesn't reject economic opportunities—it 
+                        asks how dependency relationships affect long-term strategic positioning.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three Systems Framework -->
+    <section class="systems-section">
+        <div class="systems-container">
+            <h2>Three Interconnected Systems</h2>
+            
+            <div class="systems-diagram">
+                <div class="systems-grid">
+                    <div class="system-node clusters">
+                        <h3>Clusters</h3>
+                        <p>Economic centers of production, innovation, and financial control</p>
+                    </div>
+                    <div class="system-node corridors">
+                        <h3>Corridors</h3>
+                        <p>Physical and digital infrastructure connecting economic activities</p>
+                    </div>
+                    <div class="system-node energy">
+                        <h3>Energy Systems</h3>
+                        <p>Power generation, distribution, and critical resource flows</p>
+                    </div>
+                </div>
+                
+                <div class="connections">
+                    Clusters <span class="connection-arrow">↔</span> Corridors <span class="connection-arrow">↔</span> Energy Systems
+                </div>
+            </div>
+
+            <div class="systems-explanation">
+                <div class="system-detail clusters">
+                    <h3>Clusters Analysis</h3>
+                    <ul>
+                        <li>Industrial concentration and specialization patterns</li>
+                        <li>Financial services and capital flow control points</li>
+                        <li>Innovation ecosystems and technology dependencies</li>
+                        <li>Skills development and human capital strategies</li>
+                    </ul>
+                    
+                    <div class="sovereignty-questions">
+                        <h4>Sovereignty Questions:</h4>
+                        <p>
+                            Who controls the critical nodes? What are the switching costs? 
+                            How do cluster dependencies create leverage for external actors?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="system-detail corridors">
+                    <h3>Corridors Intelligence</h3>
+                    <ul>
+                        <li>Transport infrastructure ownership and operational control</li>
+                        <li>Digital connectivity and data sovereignty implications</li>
+                        <li>Cross-border facilitation and regulatory dependencies</li>
+                        <li>Alternative route development and redundancy planning</li>
+                    </ul>
+                    
+                    <div class="sovereignty-questions">
+                        <h4>Sovereignty Questions:</h4>
+                        <p>
+                            What are the exit clauses? Who sets the operational rules? 
+                            How do infrastructure investments create long-term dependencies?
+                        </p>
+                    </div>
+                </div>
+
+                <div class="system-detail energy">
+                    <h3>Energy Systems</h3>
+                    <ul>
+                        <li>Power generation ownership and fuel source diversity</li>
+                        <li>Grid interconnection and cross-border energy flows</li>
+                        <li>Critical mineral supply chains and processing control</li>
+                        <li>Renewable energy technology and financing dependencies</li>
+                    </ul>
+                    
+                    <div class="sovereignty-questions">
+                        <h4>Sovereignty Questions:</h4>
+                        <p>
+                            Can energy flows be weaponized? What are the technology 
+                            lock-ins? How do financing structures affect operational autonomy?
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Methodology -->
+    <section class="methodology-section">
+        <div class="methodology-container">
+            <h2>How We Build Intelligence</h2>
+            
+            <div class="methodology-intro">
+                <p>
+                    <span class="emphasis">We don't gather data from conference rooms in London or New York.</span> 
+                    We work inside the systems we analyze—embedded in the corridors, clusters, and energy 
+                    networks that shape Africa's destiny.
+                </p>
+            </div>
+            
+            <div class="methodology-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>System Mapping</h3>
+                        <p>
+                            We map the interconnections between clusters, corridors, and energy systems, 
+                            identifying critical nodes, chokepoints, and dependency relationships that 
+                            create strategic leverage.
+                        </p>
+                        <div class="step-example">
+                            <h4>Example:</h4>
+                            <p>
+                                Mapping how Lobito Corridor development affects Zambian copper export 
+                                routes, creating new dependencies on Angolan infrastructure while 
+                                reducing reliance on South African ports.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>Dependency Analysis</h3>
+                        <p>
+                            We assess the costs and risks of dependency relationships, including 
+                            switching costs, alternative options, and the strategic implications 
+                            of different levels of integration.
+                        </p>
+                        <div class="step-example">
+                            <h4>Example:</h4>
+                            <p>
+                                Analyzing the sovereignty implications of Chinese financing for 
+                                infrastructure projects, including debt sustainability, operational 
+                                control mechanisms, and exit clause analysis.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>Strategic Options Assessment</h3>
+                        <p>
+                            We evaluate different strategic approaches, including diversification 
+                            strategies, coalition-building opportunities, and frameworks for 
+                            strategic refusal of disadvantageous relationships.
+                        </p>
+                        <div class="step-example">
+                            <h4>Example:</h4>
+                            <p>
+                                Developing refusal frameworks for infrastructure investments that 
+                                create excessive dependencies, while identifying alternative 
+                                financing and partnership structures.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>Ground Truth Intelligence</h3>
+                        <p>
+                            We gather intelligence through direct relationships with stakeholders who 
+                            shape outcomes, not observers who track them. Real sentiment from decision-makers, 
+                            not sanitized diplomatic reporting.
+                        </p>
+                        <div class="step-example">
+                            <h4>Example:</h4>
+                            <p>
+                                Direct stakeholder interviews to assess real political support for 
+                                corridor development projects, beyond official statements and 
+                                diplomatic communications.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>Strategic Recommendations</h3>
+                        <p>
+                            We provide actionable intelligence that serves long-term strategic 
+                            positioning, including specific recommendations for sovereignty-preserving 
+                            approaches to economic integration.
+                        </p>
+                        <div class="step-example">
+                            <h4>Example:</h4>
+                            <p>
+                                Recommending specific contract terms, partnership structures, and 
+                                coalition-building strategies that maximize economic benefits while 
+                                preserving strategic autonomy.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Applications -->
+    <section class="applications-section">
+        <div class="applications-container">
+            <h2>Intelligence in Action</h2>
+            
+            <div class="applications-grid">
+                <div class="application-card">
+                    <h3>For African Leaders</h3>
+                    
+                    <div class="use-case">
+                        <h4>Infrastructure Negotiation</h4>
+                        <p>
+                            Sovereignty analysis reveals the long-term implications of different 
+                            financing and operational structures, enabling more strategic 
+                            negotiation approaches.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h4>Strategic Refusal Frameworks</h4>
+                        <p>
+                            Understanding when and how to say "no" to opportunities that create 
+                            excessive dependencies or compromise long-term strategic positioning.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h4>Coalition Building</h4>
+                        <p>
+                            Identifying opportunities for regional cooperation that strengthens 
+                            rather than compromises individual country sovereignty.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="application-card">
+                    <h3>For Global Investors</h3>
+                    
+                    <div class="use-case">
+                        <h4>Political Risk Assessment</h4>
+                        <p>
+                            Sovereignty-first analysis reveals political dynamics and stakeholder 
+                            concerns that affect project viability and long-term sustainability.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h4>Market Reality Check</h4>
+                        <p>
+                            Understanding how sovereignty concerns affect market access, 
+                            regulatory approaches, and competitive dynamics in African markets.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case">
+                        <h4>Partnership Strategy</h4>
+                        <p>
+                            Designing investment and partnership approaches that align with 
+                            African sovereignty priorities, reducing political risks and 
+                            improving long-term viability.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Conviction Section -->
+    <section class="conviction-section">
+        <div class="conviction-container">
+            <h2>Our Conviction</h2>
+            
+            <div class="conviction-text">
+                <p>We believe that <span class="emphasis">intelligence without conviction is just data</span>. 
+                Analysis without stake is just observation.</p>
+                
+                <p>We are not neutral. We are not extractive. We are not distant.</p>
+                
+                <div class="statement">
+                    We are Africans, by birth and by choice, building intelligence 
+                    for those who share our conviction in Africa's sovereign future.
+                </div>
+                
+                <p>This is how we deliver <span class="emphasis">intelligence that bends time</span>—
+                analysis that serves not just today's decisions, but the long arc of African sovereignty.</p>
+                
+                <p>We design intelligence for those who plant seeds they may never see grow.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container">
+            <h2>See Our Framework in Action</h2>
+            <p>
+                Experience sovereignty-first analysis through our intelligence services. 
+                Join the architects building Africa's sovereign future.
+            </p>
+            
+            <div class="cta-buttons">
+                <a href="/corridors/lobito" class="cta-button">→ View Intelligence Sample</a>
+                <a href="/contact" class="cta-button secondary">→ Join the Builders</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-intro">
+                <p>MOTIF Africa is not a media brand.<br>It is an intelligence partner for Africa's long future.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="/">Manifesto</a>
+                <a href="/about">The Architects</a>
+                <a href="/corridors/lobito">Intelligence</a>
+                <a href="/contact">Contact</a>
+                <a href="/linkedin">LinkedIn</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

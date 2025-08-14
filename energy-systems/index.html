@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Energy Systems Intelligence - MOTIF Africa</title>
+    <meta name="description" content="Strategic analysis of Africa's energy infrastructure. Power generation, transmission, and storage networks that determine industrial competitiveness and development.">
+    <meta name="keywords" content="Africa energy systems, power infrastructure, renewable energy Africa, energy grid analysis, industrial energy, MOTIF Africa">
+    <meta name="author" content="MOTIF Africa">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://motifafrica.com/energy-systems">
+    <meta property="og:title" content="Energy Systems Intelligence - MOTIF Africa">
+    <meta property="og:description" content="Strategic analysis of Africa's energy infrastructure foundations that enable industrial development and competitiveness.">
+    <meta property="og:image" content="https://motifafrica.com/images/energy-systems-og.jpg">
+    <meta property="og:site_name" content="MOTIF Africa">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://motifafrica.com/energy-systems">
+    <meta property="twitter:title" content="Energy Systems Intelligence - MOTIF Africa">
+    <meta property="twitter:description" content="Strategic analysis of Africa's energy infrastructure foundations that enable industrial development and competitiveness.">
+    <meta property="twitter:image" content="https://motifafrica.com/images/energy-systems-twitter.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://motifafrica.com/energy-systems">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fefefe;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(254, 254, 254, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+        
+        .nav-links a {
+            color: #666;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #1a1a1a;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+        
+        .hero .tagline {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            letter-spacing: 0.01em;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 4rem 0;
+        }
+        
+        .section {
+            margin-bottom: 6rem;
+        }
+        
+        .section-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .energy-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+        
+        .energy-intro h2 {
+            font-size: 2rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .energy-intro p {
+            font-size: 1.1rem;
+            color: #666;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+        
+        /* Energy Systems Grid */
+        .energy-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+        
+        .energy-card {
+            background: #fafafa;
+            padding: 2.5rem;
+            border-radius: 2px;
+        }
+        
+        .energy-card h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+        }
+        
+        .energy-card .subtitle {
+            font-size: 0.9rem;
+            color: #999;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .energy-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        
+        .energy-card .stats {
+            margin-bottom: 2rem;
+        }
+        
+        .energy-card .stats ul {
+            list-style: none;
+        }
+        
+        .energy-card .stats li {
+            padding: 0.25rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 1rem;
+            font-size: 0.85rem;
+        }
+        
+        .energy-card .stats li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #1a1a1a;
+        }
+        
+        /* Research Commission */
+        .research-commission {
+            background: #1a1a1a;
+            color: white;
+            padding: 4rem;
+            border-radius: 2px;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        
+        .research-commission h3 {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .research-commission p {
+            color: #ccc;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .commission-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .commission-option {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 2px;
+        }
+        
+        .commission-option h4 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+        
+        .commission-option p {
+            font-size: 0.9rem;
+            color: #ccc;
+            margin-bottom: 0;
+        }
+        
+        .commission-cta {
+            background: white;
+            color: #1a1a1a;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .commission-cta:hover {
+            background: #f0f0f0;
+        }
+        
+        /* Footer */
+        footer {
+            border-top: 1px solid #eee;
+            padding: 4rem 0;
+            margin-top: 6rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+        }
+        
+        .footer-section h5 {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-section a {
+            color: #666;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #1a1a1a;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .commission-options {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .energy-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .container {
+                padding: 0 1.5rem;
+            }
+            
+            nav {
+                padding: 1.5rem 1.5rem;
+            }
+        }
+        
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-links">
+                <li><a href="/#framework">Framework</a></li>
+                <li><a href="/#intelligence">Intelligence</a></li>
+                <li><a href="/#projects">Projects</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Energy Systems: Industrial Foundations</h1>
+            <p class="tagline">Strategic analysis of power generation, transmission, and storage networks that determine manufacturing competitiveness</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="section">
+                <div class="section-title">Strategic Framework</div>
+                
+                <div class="energy-intro fade-in">
+                    <h2>Industrial Foundations</h2>
+                    <p>Energy systems are the power generation, transmission, and storage networks that enable industrial development and determine manufacturing competitiveness. Understanding energy infrastructure reveals where industrial clusters can form and how continental integration advances.</p>
+                </div>
+
+                <div class="energy-grid">
+                    <div class="energy-card fade-in">
+                        <h3>Southern Africa Power Pool</h3>
+                        <div class="subtitle">12-Country Unified Grid</div>
+                        <p>Regional electricity market enabling energy trading across Southern African Development Community countries for industrial coordination.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>65,000+ MW installed capacity across 12 countries</li>
+                                <li>Cross-border power trading coordination</li>
+                                <li>Enables regional industrial specialization</li>
+                                <li>Critical for mining and manufacturing competitiveness</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="energy-card fade-in">
+                        <h3>Namibia Green Hydrogen Hub</h3>
+                        <div class="subtitle">$10B+ Clean Energy Export System</div>
+                        <p>Massive renewable energy infrastructure for green hydrogen production targeting European markets via Atlantic shipping routes.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>40 GW renewable energy capacity planned</li>
+                                <li>300,000 tons annual green hydrogen production</li>
+                                <li>Direct export pipeline to European markets</li>
+                                <li>Positions Namibia as clean energy superpower</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="energy-card fade-in">
+                        <h3>DRC Grand Inga</h3>
+                        <div class="subtitle">40,000+ MW Continental Potential</div>
+                        <p>Massive hydroelectric potential on the Congo River capable of powering continental industrial development and regional integration.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>Potential for 40,000+ MW capacity</li>
+                                <li>Could power entire African continent</li>
+                                <li>Strategic for energy-intensive manufacturing</li>
+                                <li>Enables continental industrial clustering</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="energy-card fade-in">
+                        <h3>West African Solar Belt</h3>
+                        <div class="subtitle">Sahel Industrial Development</div>
+                        <p>Massive solar potential across the Sahel region enabling industrial development and regional energy trading across West Africa.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>World's highest solar irradiation levels</li>
+                                <li>Potential for 100,000+ MW solar capacity</li>
+                                <li>Enables energy-intensive manufacturing</li>
+                                <li>Strategic for regional industrial coordination</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="energy-card fade-in">
+                        <h3>East African Geothermal</h3>
+                        <div class="subtitle">Ethiopian-Kenyan Renewable Corridor</div>
+                        <p>Geothermal energy resources along the East African Rift Valley creating clean energy abundance for regional industrial development.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>15,000+ MW geothermal potential in Rift Valley</li>
+                                <li>Kenya leading continental geothermal development</li>
+                                <li>Ethiopia massive renewable energy expansion</li>
+                                <li>Enables clean manufacturing competitiveness</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="research-commission fade-in">
+                <h3>Commission Custom Energy Systems Intelligence</h3>
+                <p>Strategic analysis of power infrastructure, energy markets, and industrial development opportunities. When energy access determines competitive advantage and industrial positioning.</p>
+                
+                <div class="commission-options">
+                    <div class="commission-option">
+                        <h4>Energy Infrastructure Analysis</h4>
+                        <p>Strategic assessment of power generation, transmission, and storage systems for industrial development</p>
+                    </div>
+                    <div class="commission-option">
+                        <h4>Industrial Energy Planning</h4>
+                        <p>Energy demand forecasting and infrastructure requirements for manufacturing and industrial clusters</p>
+                    </div>
+                    <div class="commission-option">
+                        <h4>Renewable Energy Intelligence</h4>
+                        <p>Market analysis and strategic positioning for renewable energy investments and development projects</p>
+                    </div>
+                </div>
+                
+                <a href="/contact" class="commission-cta">Commission Research</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5>Intelligence</h5>
+                    <a href="/strategic-positioning">Strategic Positioning</a>
+                    <a href="/market-intelligence">Market Intelligence</a>
+                    <a href="/systems-integration">Systems Integration</a>
+                    <a href="/continental-intelligence">Continental Intelligence</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Systems</h5>
+                    <a href="/clusters">Economic Clusters</a>
+                    <a href="/corridors">Trade Corridors</a>
+                    <a href="/energy-systems">Energy Systems</a>
+                    <a href="/#framework">Strategic Framework</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Resources</h5>
+                    <a href="/research">Research Archive</a>
+                    <a href="/briefings">Intelligence Briefings</a>
+                    <a href="/newsletter">Newsletter</a>
+                    <a href="/speaking">Speaking</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Connect</h5>
+                    <a href="https://linkedin.com/company/motif-africa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="/contact">Contact</a>
+                    <a href="/about">About</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MOTIF Africa. Strategic intelligence for Africa's economic future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0s';
+                        entry.target.classList.add('fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            elements.forEach(el => observer.observe(el));
+        });
+
+        // Track commission CTA clicks
+        document.querySelector('.commission-cta').addEventListener('click', function() {
+            console.log('Energy systems research commission requested');
+        });
+    </script>
+</body>
+</html>

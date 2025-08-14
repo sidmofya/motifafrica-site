@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Join the Builders | MOTIF Africa</title>
+    <meta name="description" content="Join the architects of Africa's sovereign future. Partner with MOTIF Africa for intelligence that serves those building the continent's long future.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background: #1d1d1d;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(29, 29, 29, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #d1a347;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #d1a347;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1rem 2rem;
+            margin-top: 80px;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .breadcrumb-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .breadcrumb a {
+            color: #c7c7c7;
+            text-decoration: none;
+            font-size: 0.9rem;
+        }
+
+        .breadcrumb a:hover {
+            color: #d1a347;
+        }
+
+        .breadcrumb span {
+            color: #8a8a8a;
+            margin: 0 0.5rem;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 8rem 2rem 6rem;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23d1a347" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 3.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            line-height: 1.1;
+            letter-spacing: 1px;
+        }
+
+        .hero .subtitle {
+            font-size: 1.3rem;
+            color: #d1a347;
+            margin-bottom: 3rem;
+            font-weight: 400;
+        }
+
+        .hero .description {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.7;
+        }
+
+        /* Partnership Types */
+        .partnership-types {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .partnership-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .partnership-types h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .types-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .partnership-type {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .partnership-type::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .partnership-type:hover {
+            background: rgba(29, 29, 29, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .partnership-type h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .partnership-type .for {
+            font-size: 1rem;
+            color: #8a8a8a;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+
+        .partnership-type p {
+            color: #e5e5e5;
+            line-height: 1.7;
+            margin-bottom: 2rem;
+        }
+
+        .partnership-type .offerings {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 1.5rem;
+            border-radius: 4px;
+            border-left: 3px solid #d1a347;
+        }
+
+        .partnership-type .offerings h4 {
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #f0f0f0;
+        }
+
+        .partnership-type .offerings ul {
+            list-style: none;
+        }
+
+        .partnership-type .offerings li {
+            margin-bottom: 0.5rem;
+            padding-left: 1rem;
+            position: relative;
+            color: #c7c7c7;
+            font-size: 0.95rem;
+        }
+
+        .partnership-type .offerings li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #d1a347;
+        }
+
+        /* Contact Form Section */
+        .contact-form-section {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .form-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .contact-form-section h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .form-intro {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .form-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.7;
+            margin-bottom: 1rem;
+        }
+
+        .form-intro .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .contact-form {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 4rem 3rem;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-form::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .form-group {
+            margin-bottom: 2rem;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.8rem;
+            color: #e5e5e5;
+            font-size: 1rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid rgba(209, 163, 71, 0.2);
+            background: rgba(29, 29, 29, 0.5);
+            color: #f0f0f0;
+            font-size: 1rem;
+            font-family: inherit;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #d1a347;
+        }
+
+        .form-group input::placeholder,
+        .form-group textarea::placeholder {
+            color: #8a8a8a;
+        }
+
+        .form-group textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            background: #d1a347;
+            color: #1d1d1d;
+            padding: 1.2rem 3rem;
+            border: none;
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+            letter-spacing: 0.5px;
+        }
+
+        .submit-button:hover {
+            background: #c7512a;
+        }
+
+        /* Direct Contact */
+        .direct-contact {
+            padding: 6rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .direct-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .direct-contact h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.5rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .contact-methods {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+        }
+
+        .contact-method {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 2.5rem 2rem;
+            border-left: 4px solid #d1a347;
+        }
+
+        .contact-method h3 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .contact-method p {
+            color: #c7c7c7;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+        }
+
+        .contact-method a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid rgba(209, 163, 71, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .contact-method a:hover {
+            color: #d1a347;
+            border-bottom-color: #d1a347;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1d1d1d;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-intro {
+            margin-bottom: 3rem;
+        }
+
+        .footer-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d1a347;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(229, 229, 229, 0.1);
+            color: #8a8a8a;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .types-grid,
+            .contact-methods {
+                grid-template-columns: 1fr;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-form {
+                padding: 3rem 2rem;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/about">About</a></li>
+                <li><a href="/sovereignty-lens">Framework</a></li>
+                <li><a href="/corridors/lobito">Intelligence</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="breadcrumb-container">
+            <a href="/">Home</a>
+            <span>/</span>
+            <span>Contact</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>Join the Builders</h1>
+            <p class="subtitle">Partner with intelligence that serves sovereignty</p>
+            <p class="description">
+                We work with leaders who plant seeds they may never see grow. 
+                If you're building Africa's long future—and need intelligence 
+                that bends time—let's start a conversation.
+            </p>
+        </div>
+    </section>
+
+    <!-- Partnership Types -->
+    <section class="partnership-types">
+        <div class="partnership-container">
+            <h2>How We Partner</h2>
+            
+            <div class="types-grid">
+                <div class="partnership-type">
+                    <h3>Sovereign Intelligence</h3>
+                    <p class="for">For African Leaders & Institutions</p>
+                    <p>
+                        Strategic frameworks for sovereignty decisions. We help you understand 
+                        dependency costs before you enter relationships, and design long-term 
+                        positioning that strengthens rather than isolates.
+                    </p>
+                    <div class="offerings">
+                        <h4>Our Offering:</h4>
+                        <ul>
+                            <li>Custom Research & Analysis</li>
+                            <li>Systems Integration Strategy</li>
+                            <li>Strategic Refusal Frameworks</li>
+                            <li>Corridor & Cluster Intelligence</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="partnership-type">
+                    <h3>Market Reality Intelligence</h3>
+                    <p class="for">For Global Investors & Partners</p>
+                    <p>
+                        Ground truth about political risks, stakeholder dynamics, and why 
+                        projects actually succeed or fail. Early warning systems and market 
+                        reality that sanitized reports miss.
+                    </p>
+                    <div class="offerings">
+                        <h4>Our Offering:</h4>
+                        <ul>
+                            <li>Corridor Intelligence Subscriptions</li>
+                            <li>Political Risk Assessment</li>
+                            <li>Stakeholder Mapping</li>
+                            <li>Continental Briefings</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="partnership-type">
+                    <h3>Long-Term Positioning</h3>
+                    <p class="for">For Diaspora Champions & Legacy Builders</p>
+                    <p>
+                        Intelligence for those who never forgot—and returned. We help you 
+                        navigate the systems that shape Africa's destiny with the conviction 
+                        of insiders and the perspective of sovereigns.
+                    </p>
+                    <div class="offerings">
+                        <h4>Our Offering:</h4>
+                        <ul>
+                            <li>Strategic Positioning Analysis</li>
+                            <li>Coalition Building Intelligence</li>
+                            <li>Cultural Corridor Mapping</li>
+                            <li>Generational Strategy Frameworks</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="partnership-type">
+                    <h3>Institutional Partnerships</h3>
+                    <p class="for">For Organizations & Research Institutions</p>
+                    <p>
+                        Deep partnerships with institutions that share our conviction in 
+                        Africa's sovereign future. Co-create intelligence frameworks that 
+                        serve the continent's architects and builders.
+                    </p>
+                    <div class="offerings">
+                        <h4>Our Offering:</h4>
+                        <ul>
+                            <li>Joint Research Programs</li>
+                            <li>Intelligence Partnerships</li>
+                            <li>Framework Development</li>
+                            <li>Capacity Building</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact-form-section">
+        <div class="form-container">
+            <h2>Start the Conversation</h2>
+            
+            <div class="form-intro">
+                <p>
+                    We don't work with everyone. <span class="emphasis">We work with builders.</span>
+                </p>
+                <p>
+                    Tell us about what you're building, and we'll explore how sovereign 
+                    intelligence can serve your long-term positioning.
+                </p>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="organization">Organization</label>
+                        <input type="text" id="organization" name="organization">
+                    </div>
+                    <div class="form-group">
+                        <label for="role">Your Role</label>
+                        <input type="text" id="role" name="role" placeholder="e.g. Minister, CEO, Investment Director">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="partnership-type">Partnership Interest</label>
+                    <select id="partnership-type" name="partnership-type" required>
+                        <option value="">Select your focus area</option>
+                        <option value="sovereign-intelligence">Sovereign Intelligence (African Leaders)</option>
+                        <option value="market-reality">Market Reality Intelligence (Global Investors)</option>
+                        <option value="long-term-positioning">Long-Term Positioning (Diaspora/Legacy)</option>
+                        <option value="institutional">Institutional Partnerships</option>
+                        <option value="corridor-subscription">Corridor Intelligence Subscription</option>
+                        <option value="custom-research">Custom Research Project</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="project">What Are You Building?</label>
+                    <textarea id="project" name="project" placeholder="Tell us about your project, challenge, or vision. What are you building for Africa's future? What intelligence would serve your long-term positioning?" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="timeframe">Timeframe</label>
+                    <select id="timeframe" name="timeframe">
+                        <option value="">Select timeframe</option>
+                        <option value="immediate">Immediate (within 1 month)</option>
+                        <option value="near-term">Near-term (1-3 months)</option>
+                        <option value="medium-term">Medium-term (3-6 months)</option>
+                        <option value="long-term">Long-term (6+ months)</option>
+                        <option value="ongoing">Ongoing partnership</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-button">→ Start the Conversation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Direct Contact -->
+    <section class="direct-contact">
+        <div class="direct-container">
+            <h2>Direct Lines</h2>
+            
+            <div class="contact-methods">
+                <div class="contact-method">
+                    <h3>Intelligence Partnerships</h3>
+                    <p>For corridor intelligence subscriptions and ongoing strategic partnerships</p>
+                    <a href="mailto:intelligence@motifafrica.com">intelligence@motifafrica.com</a>
+                </div>
+
+                <div class="contact-method">
+                    <h3>Custom Research</h3>
+                    <p>For bespoke analysis and sovereignty-first research projects</p>
+                    <a href="mailto:research@motifafrica.com">research@motifafrica.com</a>
+                </div>
+
+                <div class="contact-method">
+                    <h3>Chief Architect</h3>
+                    <p>Direct line to Sid Mofya for strategic conversations and institutional partnerships</p>
+                    <a href="mailto:sid@motifafrica.com">sid@motifafrica.com</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-intro">
+                <p>MOTIF Africa is not a media brand.<br>It is an intelligence partner for Africa's long future.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="/">Manifesto</a>
+                <a href="/sovereignty-lens">Strategic Framework</a>
+                <a href="/corridors/lobito">Intelligence</a>
+                <a href="/about">About</a>
+                <a href="/linkedin">LinkedIn</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission handling
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = Object.fromEntries(formData);
+            
+            // Here you would typically send to your backend
+            console.log('Contact form submission:', data);
+            
+            // Show success message
+            alert('Thank you for reaching out. We\'ll be in touch within 48 hours to continue the conversation.');
+            
+            // Reset form
+            this.reset();
+        });
+    </script>
+</body>
+</html>

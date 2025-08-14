@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOTIF Africa - Sovereign Intelligence for Africa's Economic Future</title>
+    <meta name="description" content="We don't analyze Africa from the outside. We are inside the corridors. Inside the clusters. Putting African intelligence in the hands of those building its future.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            line-height: 1.6;
+            color: #f0f0f0;
+            background: #1d1d1d;
+            font-weight: 300;
+        }
+
+        /* Header */
+        .header {
+            background: rgba(29, 29, 29, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem 0;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(241, 245, 249, 0.1);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #d1a347;
+            text-decoration: none;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+
+        .nav-menu a {
+            text-decoration: none;
+            color: #e5e5e5;
+            font-weight: 400;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-menu a:hover {
+            color: #d1a347;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="50" cy="50" r="0.5" fill="%23d1a347" opacity="0.03"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.4;
+        }
+
+        .hero-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero h1 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 4.5rem;
+            font-weight: 400;
+            margin-bottom: 2rem;
+            color: #f0f0f0;
+            line-height: 1.1;
+            letter-spacing: 2px;
+        }
+
+        .hero .brand-name {
+            color: #d1a347;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .hero .tagline {
+            font-size: 1.4rem;
+            color: #e5e5e5;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            line-height: 1.4;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero .manifesto-teaser {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            margin-bottom: 4rem;
+            line-height: 1.6;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .hero-ctas {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-primary {
+            background: #d1a347;
+            color: #1d1d1d;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+            border: 2px solid #d1a347;
+        }
+
+        .cta-primary:hover {
+            background: transparent;
+            color: #d1a347;
+        }
+
+        .cta-secondary {
+            background: transparent;
+            color: #e5e5e5;
+            padding: 1.2rem 3rem;
+            text-decoration: none;
+            font-weight: 400;
+            font-size: 1rem;
+            border: 1px solid rgba(229, 229, 229, 0.3);
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .cta-secondary:hover {
+            background: #e5e5e5;
+            color: #1d1d1d;
+        }
+
+        /* Manifesto Section */
+        .manifesto {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+            position: relative;
+        }
+
+        .manifesto::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(45deg, transparent 0%, rgba(209, 163, 71, 0.02) 50%, transparent 100%);
+        }
+
+        .manifesto-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .manifesto h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 3rem;
+            font-weight: 400;
+            margin-bottom: 4rem;
+            color: #d1a347;
+            letter-spacing: 1px;
+        }
+
+        .manifesto-text {
+            font-size: 1.3rem;
+            line-height: 1.8;
+            color: #e5e5e5;
+            font-weight: 300;
+        }
+
+        .manifesto-text p {
+            margin-bottom: 2rem;
+        }
+
+        .manifesto-text .emphasis {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        .manifesto-text .statement {
+            font-size: 1.4rem;
+            margin: 3rem 0;
+            font-style: italic;
+        }
+
+        /* Strategic Pillars */
+        .pillars {
+            padding: 8rem 2rem;
+            background: #1d1d1d;
+        }
+
+        .pillars-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pillars h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .pillar {
+            background: rgba(43, 43, 43, 0.5);
+            padding: 3rem 2rem;
+            text-align: center;
+            border: 1px solid rgba(209, 163, 71, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pillar::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #d1a347, #c7512a);
+        }
+
+        .pillar:hover {
+            background: rgba(43, 43, 43, 0.8);
+            border-color: rgba(209, 163, 71, 0.3);
+            transform: translateY(-4px);
+        }
+
+        .pillar h3 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 1.8rem;
+            font-weight: 400;
+            margin-bottom: 1.5rem;
+            color: #d1a347;
+        }
+
+        .pillar p {
+            color: #c7c7c7;
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        .pillars-cta {
+            text-align: center;
+        }
+
+        .framework-link {
+            background: transparent;
+            color: #d1a347;
+            padding: 1rem 2.5rem;
+            text-decoration: none;
+            font-weight: 500;
+            border: 1px solid #d1a347;
+            transition: all 0.3s ease;
+            display: inline-block;
+        }
+
+        .framework-link:hover {
+            background: #d1a347;
+            color: #1d1d1d;
+        }
+
+        /* Built For Section */
+        .built-for {
+            padding: 8rem 2rem;
+            background: #2b2b2b;
+        }
+
+        .built-for-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .built-for h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            text-align: center;
+            margin-bottom: 4rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .personas-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+
+        .persona {
+            background: rgba(29, 29, 29, 0.5);
+            padding: 3rem 2.5rem;
+            border-left: 4px solid #d1a347;
+            position: relative;
+        }
+
+        .persona h3 {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 1rem;
+            color: #d1a347;
+        }
+
+        .persona .quote {
+            font-size: 1.2rem;
+            font-style: italic;
+            color: #e5e5e5;
+            line-height: 1.6;
+            position: relative;
+        }
+
+        .persona .quote::before {
+            content: '"';
+            font-size: 3rem;
+            color: rgba(209, 163, 71, 0.3);
+            position: absolute;
+            left: -1rem;
+            top: -0.5rem;
+            font-family: Georgia, serif;
+        }
+
+        .built-for-cta {
+            text-align: center;
+        }
+
+        /* Why Now Section */
+        .why-now {
+            padding: 8rem 2rem;
+            background: linear-gradient(135deg, #1d1d1d 0%, #2b2b2b 100%);
+        }
+
+        .why-now-container {
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .why-now h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 3rem;
+            color: #f0f0f0;
+            letter-spacing: 1px;
+        }
+
+        .why-now p {
+            font-size: 1.2rem;
+            line-height: 1.7;
+            color: #c7c7c7;
+            margin-bottom: 2rem;
+        }
+
+        .why-now .highlight {
+            color: #d1a347;
+            font-weight: 400;
+        }
+
+        /* Subscribe Section */
+        .subscribe {
+            padding: 8rem 2rem;
+            background: #d1a347;
+            color: #1d1d1d;
+        }
+
+        .subscribe-container {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .subscribe h2 {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            font-size: 2.8rem;
+            font-weight: 400;
+            margin-bottom: 1rem;
+            color: #1d1d1d;
+        }
+
+        .subscribe .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            color: rgba(29, 29, 29, 0.8);
+        }
+
+        .subscribe-form {
+            display: flex;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .subscribe-form input {
+            flex: 1;
+            padding: 1rem 1.5rem;
+            border: none;
+            background: rgba(29, 29, 29, 0.1);
+            color: #1d1d1d;
+            font-size: 1rem;
+        }
+
+        .subscribe-form input::placeholder {
+            color: rgba(29, 29, 29, 0.6);
+        }
+
+        .subscribe-form button {
+            background: #1d1d1d;
+            color: #d1a347;
+            border: none;
+            padding: 1rem 2rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .subscribe-form button:hover {
+            background: #2b2b2b;
+        }
+
+        /* Footer */
+        .footer {
+            background: #1d1d1d;
+            padding: 4rem 2rem 2rem;
+            border-top: 1px solid rgba(209, 163, 71, 0.1);
+        }
+
+        .footer-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .footer-intro {
+            margin-bottom: 3rem;
+        }
+
+        .footer-intro p {
+            font-size: 1.1rem;
+            color: #c7c7c7;
+            line-height: 1.6;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 3rem;
+            margin-bottom: 3rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: #e5e5e5;
+            text-decoration: none;
+            font-weight: 400;
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: #d1a347;
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(229, 229, 229, 0.1);
+            color: #8a8a8a;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 3rem;
+            }
+
+            .hero .tagline {
+                font-size: 1.2rem;
+            }
+
+            .manifesto h2 {
+                font-size: 2.2rem;
+            }
+
+            .manifesto-text {
+                font-size: 1.1rem;
+            }
+
+            .pillars-grid,
+            .personas-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-ctas {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .subscribe-form {
+                flex-direction: column;
+            }
+
+            .footer-links {
+                flex-direction: column;
+                gap: 1.5rem;
+            }
+
+            .nav-menu {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav-container">
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-menu">
+                <li><a href="/manifesto">Manifesto</a></li>
+                <li><a href="/framework">Framework</a></li>
+                <li><a href="/intelligence">Intelligence</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1>
+                <span class="brand-name">MOTIF AFRICA</span>
+                Sovereign Intelligence for Africa's Economic Future
+            </h1>
+            
+            <p class="tagline">
+                We don't analyze Africa from the outside.<br>
+                We are inside the corridors. Inside the clusters.<br>
+                We put African intelligence in the hands of those building its future.
+            </p>
+            
+            <div class="hero-ctas">
+                <a href="#manifesto" class="cta-primary">→ Read the Manifesto</a>
+                <a href="#subscribe" class="cta-secondary">→ Subscribe to the Long Africa Letter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Manifesto Section -->
+    <section class="manifesto" id="manifesto">
+        <div class="manifesto-container">
+            <h2>The MOTIF Africa Manifesto</h2>
+            
+            <div class="manifesto-text">
+                <p><span class="emphasis">Africa is not a frontier.</span><br>It is a foundation.</p>
+                
+                <p>We serve the architects of its long future—<br>the builders, the stewards, the sovereigns.</p>
+                
+                <p>We work within the systems that shape Africa's destiny:<br>
+                <span class="emphasis">Clusters</span> of capital and talent.<br>
+                <span class="emphasis">Corridors</span> of trade and movement.<br>
+                <span class="emphasis">Energy Systems</span> that will power the next century.</p>
+                
+                <p class="statement">We offer more than intelligence.<br>We offer insight that bends time.<br>Ground truth. Generational direction.</p>
+                
+                <p>We are not neutral.<br>We are not extractive.<br>We remember.</p>
+                
+                <p><span class="emphasis">And we design forward.</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Strategic Pillars -->
+    <section class="pillars">
+        <div class="pillars-container">
+            <h2>We Build Intelligence for Sovereign Strategy</h2>
+            
+            <div class="pillars-grid">
+                <div class="pillar">
+                    <h3>Clusters</h3>
+                    <p>Where capital, talent, and ambition converge.<br>Lagos. Nairobi. Cairo. Casablanca. Johannesburg.</p>
+                </div>
+                
+                <div class="pillar">
+                    <h3>Corridors</h3>
+                    <p>Arteries of trade, data, and sovereign flow.<br>Lobito. LAPSSET. North-South. Beira. Trans-Kalahari.</p>
+                </div>
+                
+                <div class="pillar">
+                    <h3>Energy Systems</h3>
+                    <p>From hydrocarbons to green electrons.<br>Africa must power itself, its way.</p>
+                </div>
+            </div>
+            
+            <div class="pillars-cta">
+                <a href="/sovereignty-lens" class="framework-link">→ Explore Our Strategic Framework</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Built For Section -->
+    <section class="built-for">
+        <div class="built-for-container">
+            <h2>Built for Those Who Move Differently</h2>
+            
+            <div class="personas-grid">
+                <div class="persona">
+                    <h3>Legacy Builders</h3>
+                    <p class="quote">Those who plant seeds they may never see grow.</p>
+                </div>
+                
+                <div class="persona">
+                    <h3>Opportunity Seekers</h3>
+                    <p class="quote">The risk-takers shaping Africa's next chapters.</p>
+                </div>
+                
+                <div class="persona">
+                    <h3>Diaspora Champions</h3>
+                    <p class="quote">The ones who never forgot—and returned.</p>
+                </div>
+                
+                <div class="persona">
+                    <h3>Institutional Investors</h3>
+                    <p class="quote">Capital with conscience and conviction.</p>
+                </div>
+            </div>
+            
+            <div class="built-for-cta">
+                <a href="#subscribe" class="framework-link">→ Read the Long Africa Letter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Now Section -->
+    <section class="why-now">
+        <div class="why-now-container">
+            <h2>Why Now? Because the Window Is Narrow</h2>
+            
+            <p><span class="highlight">Africa is the youngest continent on Earth.</span><br>
+            It holds the key to the energy transition, the next labor force, and the untapped corridors of global growth.</p>
+            
+            <p>But sovereign intelligence is lagging.<br>
+            Data is abundant. <span class="highlight">Insight is scarce.</span></p>
+            
+            <p>We exist to close that gap—with precision and conviction.</p>
+        </div>
+    </section>
+
+    <!-- Subscribe Section -->
+    <section class="subscribe" id="subscribe">
+        <div class="subscribe-container">
+            <h2>The Long Africa Letter</h2>
+            <p class="subtitle">Strategic insights for those building Africa's future—delivered monthly.</p>
+            
+            <form class="subscribe-form">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">→ Subscribe Now</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-intro">
+                <p>MOTIF Africa is not a media brand.<br>It is an intelligence partner for Africa's long future.</p>
+            </div>
+            
+            <div class="footer-links">
+                <a href="/manifesto">Manifesto</a>
+                <a href="/sovereignty-lens">Strategic Framework</a>
+                <a href="/corridors/lobito">Intelligence</a>
+                <a href="/contact">Contact</a>
+                <a href="/linkedin">LinkedIn</a>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 MOTIF Africa. Strategic Intelligence for Sovereign Decisions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Newsletter signup
+        document.querySelector('.subscribe-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const email = this.querySelector('input[type="email"]').value;
+            
+            // Here you would typically send to your backend
+            console.log('Newsletter signup:', email);
+            
+            // Show success message
+            alert('Thank you for subscribing to the Long Africa Letter!');
+            this.reset();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Economic Clusters Intelligence - MOTIF Africa</title>
+    <meta name="description" content="Strategic analysis of Africa's economic gravity wells. Deep intelligence on the clusters where capital, industry, and talent converge for self-reinforcing growth.">
+    <meta name="keywords" content="Africa economic clusters, Lagos Nairobi Cairo, African cities analysis, economic hubs, cluster intelligence, MOTIF Africa">
+    <meta name="author" content="MOTIF Africa">
+    <meta name="robots" content="index, follow">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://motifafrica.com/clusters">
+    <meta property="og:title" content="Economic Clusters Intelligence - MOTIF Africa">
+    <meta property="og:description" content="Strategic analysis of Africa's economic gravity wells where capital, industry, and talent create self-reinforcing growth.">
+    <meta property="og:image" content="https://motifafrica.com/images/clusters-og.jpg">
+    <meta property="og:site_name" content="MOTIF Africa">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://motifafrica.com/clusters">
+    <meta property="twitter:title" content="Economic Clusters Intelligence - MOTIF Africa">
+    <meta property="twitter:description" content="Strategic analysis of Africa's economic gravity wells where capital, industry, and talent create self-reinforcing growth.">
+    <meta property="twitter:image" content="https://motifafrica.com/images/clusters-twitter.jpg">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://motifafrica.com/clusters">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #1a1a1a;
+            background: #fefefe;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        
+        /* Header */
+        header {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            background: rgba(254, 254, 254, 0.95);
+            backdrop-filter: blur(20px);
+            z-index: 1000;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2rem;
+        }
+        
+        .logo {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            text-decoration: none;
+            letter-spacing: -0.02em;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2.5rem;
+        }
+        
+        .nav-links a {
+            color: #666;
+            text-decoration: none;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        
+        .nav-links a:hover {
+            color: #1a1a1a;
+        }
+        
+        /* Hero Section */
+        .hero {
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 8rem 2rem 4rem;
+        }
+        
+        .hero-content {
+            max-width: 800px;
+        }
+        
+        .hero h1 {
+            font-size: clamp(2.5rem, 4vw, 3.5rem);
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.03em;
+            line-height: 1.1;
+        }
+        
+        .hero .tagline {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 3rem;
+            font-weight: 300;
+            letter-spacing: 0.01em;
+        }
+        
+        /* Main Content */
+        .main-content {
+            padding: 4rem 0;
+        }
+        
+        .section {
+            margin-bottom: 6rem;
+        }
+        
+        .section-title {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 3rem;
+            text-align: center;
+        }
+        
+        .clusters-intro {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 4rem;
+        }
+        
+        .clusters-intro h2 {
+            font-size: 2rem;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .clusters-intro p {
+            font-size: 1.1rem;
+            color: #666;
+            font-weight: 300;
+            line-height: 1.7;
+        }
+        
+        /* Clusters Grid */
+        .clusters-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 4rem;
+        }
+        
+        .cluster-card {
+            background: #fafafa;
+            padding: 2.5rem;
+            border-radius: 2px;
+        }
+        
+        .cluster-card h3 {
+            font-size: 1.3rem;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            letter-spacing: -0.01em;
+        }
+        
+        .cluster-card .subtitle {
+            font-size: 0.9rem;
+            color: #999;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        
+        .cluster-card p {
+            color: #666;
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            font-size: 0.95rem;
+        }
+        
+        .cluster-card .stats {
+            margin-bottom: 2rem;
+        }
+        
+        .cluster-card .stats ul {
+            list-style: none;
+        }
+        
+        .cluster-card .stats li {
+            padding: 0.25rem 0;
+            color: #666;
+            position: relative;
+            padding-left: 1rem;
+            font-size: 0.85rem;
+        }
+        
+        .cluster-card .stats li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: #1a1a1a;
+        }
+        
+        /* Research Commission */
+        .research-commission {
+            background: #1a1a1a;
+            color: white;
+            padding: 4rem;
+            border-radius: 2px;
+            text-align: center;
+            margin: 4rem 0;
+        }
+        
+        .research-commission h3 {
+            font-size: 1.8rem;
+            font-weight: 300;
+            margin-bottom: 1rem;
+            letter-spacing: -0.02em;
+        }
+        
+        .research-commission p {
+            color: #ccc;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            line-height: 1.6;
+        }
+        
+        .commission-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        .commission-option {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 2px;
+        }
+        
+        .commission-option h4 {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            color: white;
+        }
+        
+        .commission-option p {
+            font-size: 0.9rem;
+            color: #ccc;
+            margin-bottom: 0;
+        }
+        
+        .commission-cta {
+            background: white;
+            color: #1a1a1a;
+            padding: 1rem 2rem;
+            text-decoration: none;
+            border-radius: 2px;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        
+        .commission-cta:hover {
+            background: #f0f0f0;
+        }
+        
+        /* Footer */
+        footer {
+            border-top: 1px solid #eee;
+            padding: 4rem 0;
+            margin-top: 6rem;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 3rem;
+        }
+        
+        .footer-section h5 {
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: #999;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 1.5rem;
+        }
+        
+        .footer-section a {
+            color: #666;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 0.75rem;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        
+        .footer-section a:hover {
+            color: #1a1a1a;
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            margin-top: 3rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eee;
+            color: #999;
+            font-size: 0.9rem;
+        }
+        
+        /* Responsive */
+        @media (max-width: 1024px) {
+            .commission-options {
+                grid-template-columns: 1fr;
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .clusters-grid {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .container {
+                padding: 0 1.5rem;
+            }
+            
+            nav {
+                padding: 1.5rem 1.5rem;
+            }
+        }
+        
+        /* Animations */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s ease forwards;
+        }
+        
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/" class="logo">MOTIF AFRICA</a>
+            <ul class="nav-links">
+                <li><a href="/#framework">Framework</a></li>
+                <li><a href="/#intelligence">Intelligence</a></li>
+                <li><a href="/#projects">Projects</a></li>
+                <li><a href="/#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Economic Clusters: Africa's Gravity Wells</h1>
+            <p class="tagline">Strategic analysis of high-density hubs where capital, industry, and talent create self-reinforcing growth</p>
+        </div>
+    </section>
+
+    <main class="main-content">
+        <div class="container">
+            <section class="section">
+                <div class="section-title">Strategic Framework</div>
+                
+                <div class="clusters-intro fade-in">
+                    <h2>Economic Gravity Wells</h2>
+                    <p>Economic clusters are high-density hubs where capital, industry, and talent converge to create self-reinforcing growth patterns. Understanding cluster dynamics reveals where economic power concentrates and how it shapes continental development.</p>
+                </div>
+
+                <div class="clusters-grid">
+                    <div class="cluster-card fade-in">
+                        <h3>Lagos</h3>
+                        <div class="subtitle">West Africa's Financial & Tech Hub</div>
+                        <p>Nigeria's economic engine controlling regional finance, technology innovation, and cultural influence across 200+ million people.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>$90B+ metropolitan GDP</li>
+                                <li>70% of Nigeria's industrial capacity</li>
+                                <li>Regional HQ for 60% of multinationals</li>
+                                <li>Fastest-growing fintech ecosystem in Africa</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cluster-card fade-in">
+                        <h3>Nairobi</h3>
+                        <div class="subtitle">East Africa's Innovation Gateway</div>
+                        <p>Kenya's capital serving as the regional innovation and trade hub connecting East Africa to global markets.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>Regional HQ for 100+ international organizations</li>
+                                <li>$45B+ metropolitan economy</li>
+                                <li>Leading mobile money and fintech innovation</li>
+                                <li>Primary gateway for East African trade</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cluster-card fade-in">
+                        <h3>Cairo</h3>
+                        <div class="subtitle">North Africa's Manufacturing Nexus</div>
+                        <p>Egypt's capital controlling Mediterranean trade flows and serving as the manufacturing base for North Africa and Middle East.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>Controls 10% of global trade via Suez Canal</li>
+                                <li>$200B+ metropolitan economy</li>
+                                <li>Regional manufacturing and logistics hub</li>
+                                <li>Gateway between Africa, Europe, and Asia</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cluster-card fade-in">
+                        <h3>Johannesburg</h3>
+                        <div class="subtitle">Southern Africa's Financial Capital</div>
+                        <p>South Africa's economic powerhouse controlling mining finance, regional banking, and industrial coordination across Southern Africa.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>$110B+ metropolitan GDP</li>
+                                <li>Continental mining and finance headquarters</li>
+                                <li>50% of South Africa's economic activity</li>
+                                <li>Regional industrial and logistics coordination</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="cluster-card fade-in">
+                        <h3>Casablanca</h3>
+                        <div class="subtitle">Africa-Europe-Middle East Gateway</div>
+                        <p>Morocco's commercial capital serving as the strategic link between African, European, and Middle Eastern markets.</p>
+                        <div class="stats">
+                            <ul>
+                                <li>60% of Morocco's industrial capacity</li>
+                                <li>Regional financial services hub</li>
+                                <li>Gateway for African-European trade</li>
+                                <li>Strategic Atlantic and Mediterranean access</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="research-commission fade-in">
+                <h3>Commission Custom Cluster Intelligence</h3>
+                <p>Deep strategic analysis tailored to your specific cluster investment, expansion, or positioning decisions. When understanding local economic dynamics determines success or failure.</p>
+                
+                <div class="commission-options">
+                    <div class="commission-option">
+                        <h4>Market Entry Analysis</h4>
+                        <p>Strategic assessment for establishing operations within specific economic clusters</p>
+                    </div>
+                    <div class="commission-option">
+                        <h4>Competitive Intelligence</h4>
+                        <p>Deep analysis of cluster dynamics, key players, and strategic positioning opportunities</p>
+                    </div>
+                    <div class="commission-option">
+                        <h4>Investment Due Diligence</h4>
+                        <p>Comprehensive cluster analysis for capital deployment and expansion decisions</p>
+                    </div>
+                </div>
+                
+                <a href="/contact" class="commission-cta">Commission Research</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h5>Intelligence</h5>
+                    <a href="/strategic-positioning">Strategic Positioning</a>
+                    <a href="/market-intelligence">Market Intelligence</a>
+                    <a href="/systems-integration">Systems Integration</a>
+                    <a href="/continental-intelligence">Continental Intelligence</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Systems</h5>
+                    <a href="/clusters">Economic Clusters</a>
+                    <a href="/corridors">Trade Corridors</a>
+                    <a href="/energy-systems">Energy Systems</a>
+                    <a href="/#framework">Strategic Framework</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Resources</h5>
+                    <a href="/research">Research Archive</a>
+                    <a href="/briefings">Intelligence Briefings</a>
+                    <a href="/newsletter">Newsletter</a>
+                    <a href="/speaking">Speaking</a>
+                </div>
+                <div class="footer-section">
+                    <h5>Connect</h5>
+                    <a href="https://linkedin.com/company/motif-africa" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="/contact">Contact</a>
+                    <a href="/about">About</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MOTIF Africa. Strategic intelligence for Africa's economic future.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade in animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const elements = document.querySelectorAll('.fade-in');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.animationDelay = '0s';
+                        entry.target.classList.add('fade-in');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            elements.forEach(el => observer.observe(el));
+        });
+
+        // Track commission CTA clicks
+        document.querySelector('.commission-cta').addEventListener('click', function() {
+            console.log('Cluster research commission requested');
+        });
+    </script>
+</body>
+</html>
