@@ -105,10 +105,11 @@
   to = "/#contact"
   status = 302
 
-[[redirects]]
-  from = "/contact"
-  to = "/#contact"
-  status = 302
+# Removed /contact redirect because a dedicated contact page now exists
+# [[redirects]]
+#   from = "/contact"
+#   to = "/#contact"
+#   status = 302
 
 [[redirects]]
   from = "/jacobean-compromise"
